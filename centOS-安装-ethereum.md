@@ -8,4 +8,4 @@ $  make geth
 $  ls -al  build/bin/geth
 
 Running
-$ ./go-ethereum/build/bin/geth
+$ /root/go-ethereum-1.4.12/go-ethereum/build/bin/geth
