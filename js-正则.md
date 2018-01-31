@@ -23,5 +23,8 @@ console.log(formatCash(test)) // 1,234,567,890
 用正则实现：
 let test='1234567890'
 let format = test.replace(/\B(?=(\d{3})+(?!\d))/g,',')
-
-
+      console.log(format)
+  练习：1234567890 --> 123***
+let test='1234567890'
+let format = test.replace(/(\b\w{3})\w+/,'$1***')  
+ console.log(format)
